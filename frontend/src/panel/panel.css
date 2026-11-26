@@ -1,0 +1,47 @@
+/* Tailwind (solo variables base + utilidades) y reset acotado al panel. El reset usa :where()
+   (especificidad 0) para que nunca gane a las utilidades de Tailwind. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:where(.wr-panel) {
+  font-family: 'Inter', sans-serif;
+  background-color: #f4f6f8;
+  color: #1e293b;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+:where(.wr-panel *, .wr-panel *::before, .wr-panel *::after) {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+:where(.wr-panel h1, .wr-panel h2, .wr-panel p, .wr-panel ul, .wr-panel figure) { margin: 0; }
+:where(.wr-panel h1, .wr-panel h2) { font-size: inherit; font-weight: inherit; }
+:where(.wr-panel ul) { list-style: none; padding: 0; }
+:where(.wr-panel a) { color: inherit; text-decoration: inherit; }
+:where(.wr-panel button, .wr-panel input, .wr-panel select) {
+  font-family: inherit; font-size: 100%; font-weight: inherit; line-height: inherit;
+  color: inherit; margin: 0; padding: 0; text-transform: none;
+}
+:where(.wr-panel button) { background-color: transparent; background-image: none; cursor: pointer; }
+:where(.wr-panel table) { border-collapse: collapse; text-indent: 0; border-color: inherit; }
+:where(.wr-panel img, .wr-panel svg, .wr-panel canvas) { display: block; vertical-align: middle; }
+:where(.wr-panel input)::placeholder { color: #9ca3af; opacity: 1; }
+:where(.wr-panel [hidden]) { display: none; }
+
+/* Scrollbar sutil (igual que el diseño original) */
+.wr-panel ::-webkit-scrollbar { width: 5px; height: 5px; }
+.wr-panel ::-webkit-scrollbar-track { background: transparent; }
+.wr-panel ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+.wr-panel ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+.wr-panel .sidebar-transition { transition: width 0.25s ease, transform 0.25s ease; }
+.wr-panel .nav-item-active { background-color: #1b8a7a !important; color: #ffffff !important; }
+.wr-panel .nav-item-active i, .wr-panel .nav-item-active svg { color: #ffffff !important; }
+.wr-panel .card-shadow { box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.03); }
+
+/* El <body> del diseño original no tiene margen y no hace scroll (el scroll es del <main>) */
+body:has(.wr-panel) { margin: 0; overflow: hidden; }

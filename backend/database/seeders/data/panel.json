@@ -1,0 +1,956 @@
+{
+ "NAV_ITEMS": [
+  {
+   "id": "inicio",
+   "label": "Inicio",
+   "icon": "home",
+   "hasArrow": false
+  },
+  {
+   "id": "desarrollo",
+   "label": "Desarrollo Comunitario",
+   "icon": "heart-handshake",
+   "hasArrow": true
+  },
+  {
+   "id": "desastres",
+   "label": "Respuesta a Desastres",
+   "icon": "briefcase-medical",
+   "hasArrow": true
+  },
+  {
+   "id": "seguridad",
+   "label": "Seguridad Alimentaria",
+   "icon": "sprout",
+   "hasArrow": true
+  },
+  {
+   "id": "salud",
+   "label": "Salud Comunitaria",
+   "icon": "heart-pulse",
+   "hasArrow": true
+  },
+  {
+   "id": "economica",
+   "label": "Oportunidad Económica",
+   "icon": "banknote",
+   "hasArrow": true
+  },
+  {
+   "id": "justicia",
+   "label": "Justicia y Paz",
+   "icon": "scale",
+   "hasArrow": true
+  },
+  {
+   "id": "voluntariado",
+   "label": "Voluntariado",
+   "icon": "user-check",
+   "hasArrow": true
+  },
+  {
+   "id": "refugiados",
+   "label": "Patrocinio de Refugiados",
+   "icon": "users",
+   "hasArrow": true
+  },
+  {
+   "id": "donaciones",
+   "label": "Donaciones y Recursos",
+   "icon": "wallet",
+   "hasArrow": true
+  },
+  {
+   "id": "informes",
+   "label": "Informes de Impacto",
+   "icon": "file-text",
+   "hasArrow": true
+  },
+  {
+   "id": "administracion",
+   "label": "Administración",
+   "icon": "settings",
+   "hasArrow": true
+  }
+ ],
+ "PERIOD_DATA": {
+  "Este mes": {
+   "kpis": [
+    {
+     "title": "Donaciones Totales",
+     "value": "$ 8.64 M",
+     "trend": "12.9%",
+     "up": true,
+     "sub": "vs. mes anterior",
+     "icon": "hand-heart"
+    },
+    {
+     "title": "Familias Apoyadas",
+     "value": "4.32 M",
+     "trend": "8.7%",
+     "up": true,
+     "sub": "vs. mes anterior",
+     "icon": "users"
+    },
+    {
+     "title": "Proyectos Activos",
+     "value": "291",
+     "trend": "10.1%",
+     "up": true,
+     "sub": "vs. mes anterior",
+     "icon": "map"
+    },
+    {
+     "title": "Voluntarios en Campo",
+     "value": "1.85 K",
+     "trend": "10.1%",
+     "up": true,
+     "sub": "vs. mes anterior",
+     "icon": "user-plus"
+    },
+    {
+     "title": "Países Atendidos",
+     "value": "30",
+     "trend": "15.4%",
+     "up": true,
+     "sub": "vs. mes anterior",
+     "icon": "globe"
+    },
+    {
+     "title": "Respuestas Urgentes",
+     "value": "18",
+     "trend": "3",
+     "up": false,
+     "sub": "vs. ayer",
+     "icon": "megaphone"
+    }
+   ],
+   "trendChart": [
+    5.2,
+    10,
+    14.6,
+    11.5,
+    16.4,
+    21.8
+   ],
+   "impactCenter": "$ 8.64 M",
+   "impactData": [
+    46,
+    33,
+    13,
+    8
+   ],
+   "countriesData": [
+    42.5,
+    36.5,
+    28,
+    21,
+    19.5
+   ],
+   "donorsData": [
+    40,
+    25,
+    20,
+    15
+   ],
+   "comboBars": [
+    215,
+    245,
+    280,
+    255,
+    320,
+    410
+   ],
+   "comboLine": [
+    11.5,
+    13,
+    15.8,
+    14.6,
+    17.2,
+    22.1
+   ],
+   "expensesCenter": "$ 5.83 M",
+   "expensesData": [
+    48,
+    18,
+    16,
+    11,
+    7
+   ]
+  },
+  "Último trimestre": {
+   "kpis": [
+    {
+     "title": "Donaciones Totales",
+     "value": "$ 24.80 M",
+     "trend": "15.2%",
+     "up": true,
+     "sub": "vs. trim. anterior",
+     "icon": "hand-heart"
+    },
+    {
+     "title": "Familias Apoyadas",
+     "value": "5.10 M",
+     "trend": "11.4%",
+     "up": true,
+     "sub": "vs. trim. anterior",
+     "icon": "users"
+    },
+    {
+     "title": "Proyectos Activos",
+     "value": "314",
+     "trend": "14.0%",
+     "up": true,
+     "sub": "vs. trim. anterior",
+     "icon": "map"
+    },
+    {
+     "title": "Voluntarios en Campo",
+     "value": "2.12 K",
+     "trend": "9.8%",
+     "up": true,
+     "sub": "vs. trim. anterior",
+     "icon": "user-plus"
+    },
+    {
+     "title": "Países Atendidos",
+     "value": "32",
+     "trend": "6.6%",
+     "up": true,
+     "sub": "vs. trim. anterior",
+     "icon": "globe"
+    },
+    {
+     "title": "Respuestas Urgentes",
+     "value": "24",
+     "trend": "2",
+     "up": false,
+     "sub": "vs. semana pasada",
+     "icon": "megaphone"
+    }
+   ],
+   "trendChart": [
+    14,
+    16.5,
+    18.2,
+    19.8,
+    22.4,
+    24.8
+   ],
+   "impactCenter": "$ 24.80 M",
+   "impactData": [
+    44,
+    35,
+    12,
+    9
+   ],
+   "countriesData": [
+    48,
+    41.2,
+    33.5,
+    25,
+    22.8
+   ],
+   "donorsData": [
+    38,
+    27,
+    21,
+    14
+   ],
+   "comboBars": [
+    290,
+    310,
+    340,
+    365,
+    395,
+    450
+   ],
+   "comboLine": [
+    14,
+    15.5,
+    17,
+    18.5,
+    20.5,
+    24
+   ],
+   "expensesCenter": "$ 16.40 M",
+   "expensesData": [
+    50,
+    17,
+    15,
+    11,
+    7
+   ]
+  },
+  "Este año": {
+   "kpis": [
+    {
+     "title": "Donaciones Totales",
+     "value": "$ 68.50 M",
+     "trend": "18.4%",
+     "up": true,
+     "sub": "vs. año anterior",
+     "icon": "hand-heart"
+    },
+    {
+     "title": "Familias Apoyadas",
+     "value": "6.45 M",
+     "trend": "14.1%",
+     "up": true,
+     "sub": "vs. año anterior",
+     "icon": "users"
+    },
+    {
+     "title": "Proyectos Activos",
+     "value": "342",
+     "trend": "16.5%",
+     "up": true,
+     "sub": "vs. año anterior",
+     "icon": "map"
+    },
+    {
+     "title": "Voluntarios en Campo",
+     "value": "3.40 K",
+     "trend": "19.2%",
+     "up": true,
+     "sub": "vs. año anterior",
+     "icon": "user-plus"
+    },
+    {
+     "title": "Países Atendidos",
+     "value": "34",
+     "trend": "13.3%",
+     "up": true,
+     "sub": "vs. año anterior",
+     "icon": "globe"
+    },
+    {
+     "title": "Respuestas Urgentes",
+     "value": "41",
+     "trend": "5",
+     "up": false,
+     "sub": "activas hoy",
+     "icon": "megaphone"
+    }
+   ],
+   "trendChart": [
+    18.5,
+    25,
+    34.2,
+    42.8,
+    55.1,
+    68.5
+   ],
+   "impactCenter": "$ 68.50 M",
+   "impactData": [
+    45,
+    34,
+    13,
+    8
+   ],
+   "countriesData": [
+    49.2,
+    44.8,
+    38,
+    29.5,
+    26.1
+   ],
+   "donorsData": [
+    36,
+    28,
+    22,
+    14
+   ],
+   "comboBars": [
+    320,
+    355,
+    390,
+    415,
+    445,
+    485
+   ],
+   "comboLine": [
+    16,
+    18.2,
+    19.5,
+    21,
+    23.2,
+    24.8
+   ],
+   "expensesCenter": "$ 45.10 M",
+   "expensesData": [
+    51,
+    16,
+    15,
+    11,
+    7
+   ]
+  }
+ },
+ "SUBPAGES_DATA": {
+  "desarrollo": {
+   "title": "Desarrollo Comunitario",
+   "subtitle": "Fortalecimiento de capacidades locales y liderazgo sostenible en comunidades vulnerables.",
+   "badge": "46% del Impacto Global",
+   "kpis": [
+    {
+     "label": "Comunidades Asociadas",
+     "value": "418",
+     "change": "+12 este mes"
+    },
+    {
+     "label": "Líderes Capacitados",
+     "value": "12,450",
+     "change": "+8.4% vs. anterior"
+    },
+    {
+     "label": "Socios Locales Activos",
+     "value": "64",
+     "change": "100% operativos"
+    },
+    {
+     "label": "Inversión Asignada",
+     "value": "$ 3.97 M",
+     "change": "Ejecución al 89%"
+    }
+   ],
+   "items": [
+    {
+     "name": "Empoderamiento de Liderazgo Rural",
+     "country": "Guatemala",
+     "beneficiaries": "18,200",
+     "status": "Activo",
+     "progress": 84
+    },
+    {
+     "name": "Resiliencia Climática y Agua Limpia",
+     "country": "Honduras",
+     "beneficiaries": "14,500",
+     "status": "Activo",
+     "progress": 76
+    },
+    {
+     "name": "Alfabetización y Educación Comunitaria",
+     "country": "Uganda",
+     "beneficiaries": "11,800",
+     "status": "Activo",
+     "progress": 92
+    },
+    {
+     "name": "Desarrollo Agrícola Sostenible",
+     "country": "Malaui",
+     "beneficiaries": "9,400",
+     "status": "En Revisión",
+     "progress": 65
+    }
+   ]
+  },
+  "desastres": {
+   "title": "Respuesta a Desastres",
+   "subtitle": "Asistencia humanitaria inmediata, reconstrucción y reducción de riesgos ante emergencias.",
+   "badge": "18 Respuestas Urgentes Activas",
+   "kpis": [
+    {
+     "label": "Emergencias Activas",
+     "value": "18",
+     "change": "12 Internacionales / 6 NA"
+    },
+    {
+     "label": "Kits de Ayuda Entregados",
+     "value": "84,320",
+     "change": "+4,200 esta semana"
+    },
+    {
+     "label": "Refugios Rehabilitados",
+     "value": "1,940",
+     "change": "94% completados"
+    },
+    {
+     "label": "Fondo de Emergencia",
+     "value": "$ 3.97 M",
+     "change": "Disponible inmediato"
+    }
+   ],
+   "items": [
+    {
+     "name": "Respuesta a Inundaciones Estacionales",
+     "country": "Honduras",
+     "beneficiaries": "22,000",
+     "status": "Urgente",
+     "progress": 68
+    },
+    {
+     "name": "Asistencia Alimentaria de Emergencia",
+     "country": "Kenia",
+     "beneficiaries": "19,500",
+     "status": "Urgente",
+     "progress": 74
+    },
+    {
+     "name": "Reconstrucción de Viviendas",
+     "country": "Norteamérica",
+     "beneficiaries": "8,150",
+     "status": "Activo",
+     "progress": 88
+    },
+    {
+     "name": "Suministro de Agua Potable y Saneamiento",
+     "country": "Bangladés",
+     "beneficiaries": "15,300",
+     "status": "Activo",
+     "progress": 81
+    }
+   ]
+  },
+  "seguridad": {
+   "title": "Seguridad Alimentaria",
+   "subtitle": "Agricultura climáticamente inteligente, bancos de semillas y nutrición familiar.",
+   "badge": "Programa Prioritario",
+   "kpis": [
+    {
+     "label": "Hectáreas Cultivadas",
+     "value": "34,800",
+     "change": "+15.2% productividad"
+    },
+    {
+     "label": "Bancos de Semillas",
+     "value": "142",
+     "change": "98% autosostenibles"
+    },
+    {
+     "label": "Familias con Huertos",
+     "value": "96,400",
+     "change": "+3,100 este trimestre"
+    },
+    {
+     "label": "Reducción Desnutrición",
+     "value": "38%",
+     "change": "Promedio regional"
+    }
+   ],
+   "items": [
+    {
+     "name": "Agricultura de Conservación en Laderas",
+     "country": "Guatemala",
+     "beneficiaries": "24,300",
+     "status": "Activo",
+     "progress": 91
+    },
+    {
+     "name": "Sistemas de Riego por Goteo Comunitario",
+     "country": "Nicaragua",
+     "beneficiaries": "12,100",
+     "status": "Activo",
+     "progress": 79
+    },
+    {
+     "name": "Cosecha de Agua y Silos Metálicos",
+     "country": "Malaui",
+     "beneficiaries": "11,600",
+     "status": "Activo",
+     "progress": 85
+    }
+   ]
+  },
+  "salud": {
+   "title": "Salud Comunitaria",
+   "subtitle": "Prevención de enfermedades, salud materno-infantil y acceso a agua segura.",
+   "badge": "Cobertura Rural",
+   "kpis": [
+    {
+     "label": "Promotores de Salud",
+     "value": "3,420",
+     "change": "+210 certificados"
+    },
+    {
+     "label": "Clínicas Móviles",
+     "value": "48",
+     "change": "30 países cubiertos"
+    },
+    {
+     "label": "Controles Prenatales",
+     "value": "28,900",
+     "change": "+14% vs. mes anterior"
+    },
+    {
+     "label": "Sistemas de Agua",
+     "value": "512",
+     "change": "Operativos al 97%"
+    }
+   ],
+   "items": [
+    {
+     "name": "Salud Materno-Infantil y Nutrición",
+     "country": "Uganda",
+     "beneficiaries": "16,200",
+     "status": "Activo",
+     "progress": 87
+    },
+    {
+     "name": "Prevención de Malaria y Saneamiento",
+     "country": "Mozambique",
+     "beneficiaries": "19,800",
+     "status": "Activo",
+     "progress": 82
+    },
+    {
+     "name": "Filtros Bioarena para Agua Segura",
+     "country": "Honduras",
+     "beneficiaries": "10,450",
+     "status": "Activo",
+     "progress": 94
+    }
+   ]
+  },
+  "economica": {
+   "title": "Oportunidad Económica",
+   "subtitle": "Grupos de ahorro comunitario, microemprendimientos y capacitación técnica.",
+   "badge": "Inclusión Financiera",
+   "kpis": [
+    {
+     "label": "Grupos de Ahorro (VSLA)",
+     "value": "2,840",
+     "change": "82% liderados por mujeres"
+    },
+    {
+     "label": "Capital Ahorrado",
+     "value": "$ 4.15 M",
+     "change": "+19.3% anual"
+    },
+    {
+     "label": "Microempresas Creadas",
+     "value": "6,720",
+     "change": "Tasa éxito 91%"
+    },
+    {
+     "label": "Tasa de Reembolso",
+     "value": "98.4%",
+     "change": "Cartera saludable"
+    }
+   ],
+   "items": [
+    {
+     "name": "Cajas Rurales de Ahorro y Crédito",
+     "country": "Guatemala",
+     "beneficiaries": "15,400",
+     "status": "Activo",
+     "progress": 95
+    },
+    {
+     "name": "Emprendimiento Juvenil y Oficios",
+     "country": "Kenia",
+     "beneficiaries": "8,900",
+     "status": "Activo",
+     "progress": 78
+    },
+    {
+     "name": "Cadenas de Valor de Café y Cacao",
+     "country": "Honduras",
+     "beneficiaries": "11,200",
+     "status": "Activo",
+     "progress": 86
+    }
+   ]
+  },
+  "justicia": {
+   "title": "Justicia y Paz",
+   "subtitle": "Reconciliación comunitaria, equidad de género y defensa de la dignidad humana.",
+   "badge": "8% Iniciativas Globales",
+   "kpis": [
+    {
+     "label": "Comités de Paz Activos",
+     "value": "195",
+     "change": "+18 nuevos comités"
+    },
+    {
+     "label": "Talleres de Reconciliación",
+     "value": "640",
+     "change": "18,500 participantes"
+    },
+    {
+     "label": "Campañas de Incidencia",
+     "value": "34",
+     "change": "Alcance internacional"
+    },
+    {
+     "label": "Inversión en Justicia",
+     "value": "$ 691 K",
+     "change": "100% financiado"
+    }
+   ],
+   "items": [
+    {
+     "name": "Construcción de Paz y Mediación Local",
+     "country": "Colombia",
+     "beneficiaries": "9,200",
+     "status": "Activo",
+     "progress": 83
+    },
+    {
+     "name": "Prevención de Violencia y Protección",
+     "country": "Uganda",
+     "beneficiaries": "12,400",
+     "status": "Activo",
+     "progress": 88
+    },
+    {
+     "name": "Justicia Climática y Derechos de Tierra",
+     "country": "Filipinas",
+     "beneficiaries": "7,800",
+     "status": "Activo",
+     "progress": 74
+    }
+   ]
+  },
+  "voluntariado": {
+   "title": "Voluntariado",
+   "subtitle": "Gestión de voluntarios en campo, brigadas técnicas y servicio comunitario.",
+   "badge": "1.85 K Voluntarios Activos",
+   "kpis": [
+    {
+     "label": "Voluntarios en Campo",
+     "value": "1,850",
+     "change": "+10.1% vs. mes anterior"
+    },
+    {
+     "label": "Horas de Servicio",
+     "value": "142,800",
+     "change": "Este trimestre"
+    },
+    {
+     "label": "Brigadas Activas",
+     "value": "68",
+     "change": "En 30 países"
+    },
+    {
+     "label": "Nuevas Solicitudes",
+     "value": "312",
+     "change": "En proceso de selección"
+    }
+   ],
+   "items": [
+    {
+     "name": "Brigada de Reconstrucción DRS",
+     "country": "Estados Unidos",
+     "beneficiaries": "4,200",
+     "status": "Activo",
+     "progress": 90
+    },
+    {
+     "name": "Asesores Técnicos Agrícolas",
+     "country": "Guatemala",
+     "beneficiaries": "8,500",
+     "status": "Activo",
+     "progress": 85
+    },
+    {
+     "name": "Voluntarios de Salud Comunitaria",
+     "country": "Malaui",
+     "beneficiaries": "11,200",
+     "status": "Activo",
+     "progress": 92
+    }
+   ]
+  },
+  "refugiados": {
+   "title": "Patrocinio de Refugiados",
+   "subtitle": "Acogida, reasentamiento e integración digna de familias desplazadas.",
+   "badge": "Apoyo Integral",
+   "kpis": [
+    {
+     "label": "Familias Reasentadas",
+     "value": "640",
+     "change": "+45 este trimestre"
+    },
+    {
+     "label": "Grupos Patrocinadores",
+     "value": "318",
+     "change": "Iglesias y comunidades"
+    },
+    {
+     "label": "Tasa de Integración Laboral",
+     "value": "86%",
+     "change": "A los 6 meses"
+    },
+    {
+     "label": "Estudiantes Apoyados",
+     "value": "1,420",
+     "change": "Becas escolares activas"
+    }
+   ],
+   "items": [
+    {
+     "name": "Programa de Acogida Familiar",
+     "country": "Canadá",
+     "beneficiaries": "3,800",
+     "status": "Activo",
+     "progress": 94
+    },
+    {
+     "name": "Asistencia Legal y Orientación Cultural",
+     "country": "Estados Unidos",
+     "beneficiaries": "2,950",
+     "status": "Activo",
+     "progress": 88
+    },
+    {
+     "name": "Apoyo a Desplazados Internos",
+     "country": "Honduras",
+     "beneficiaries": "5,100",
+     "status": "Urgente",
+     "progress": 72
+    }
+   ]
+  },
+  "donaciones": {
+   "title": "Donaciones y Recursos",
+   "subtitle": "Transparencia financiera, gestión de donantes y asignación eficiente de fondos.",
+   "badge": "$ 8.64 M Recaudados",
+   "kpis": [
+    {
+     "label": "Donaciones Totales",
+     "value": "$ 8.64 M",
+     "change": "+12.9% vs. mes anterior"
+    },
+    {
+     "label": "Donantes Recurrentes",
+     "value": "28,450",
+     "change": "Retención del 91%"
+    },
+    {
+     "label": "Eficiencia en Programas",
+     "value": "86.4%",
+     "change": "Directo a campo"
+    },
+    {
+     "label": "Donación Promedio",
+     "value": "$ 64.50",
+     "change": "+$4.20 vs. anterior"
+    }
+   ],
+   "items": [
+    {
+     "name": "Fondo Global de Respuesta Rápida",
+     "country": "Global",
+     "beneficiaries": "120,000",
+     "status": "Activo",
+     "progress": 96
+    },
+    {
+     "name": "Campaña Cosecha y Seguridad Alimentaria",
+     "country": "Global",
+     "beneficiaries": "85,000",
+     "status": "Activo",
+     "progress": 82
+    },
+    {
+     "name": "Catálogo de Regalos Solidarios",
+     "country": "Global",
+     "beneficiaries": "42,000",
+     "status": "Activo",
+     "progress": 89
+    }
+   ]
+  },
+  "informes": {
+   "title": "Informes de Impacto",
+   "subtitle": "Auditorías, métricas de evaluación y reportes anuales de transparencia.",
+   "badge": "Transparencia Certificada",
+   "kpis": [
+    {
+     "label": "Informes Publicados",
+     "value": "42",
+     "change": "Actualizado hoy"
+    },
+    {
+     "label": "Proyectos Auditados",
+     "value": "100%",
+     "change": "Estándar internacional"
+    },
+    {
+     "label": "Índice de Impacto",
+     "value": "9.4 / 10",
+     "change": "Evaluación externa"
+    },
+    {
+     "label": "Descargas del Informe",
+     "value": "18.2 K",
+     "change": "Este mes"
+    }
+   ],
+   "items": [
+    {
+     "name": "Informe Anual de Impacto Global",
+     "country": "Global",
+     "beneficiaries": "4.32 M",
+     "status": "Publicado",
+     "progress": 100
+    },
+    {
+     "name": "Auditoría Financiera Independiente",
+     "country": "Norteamérica",
+     "beneficiaries": "N/A",
+     "status": "Publicado",
+     "progress": 100
+    },
+    {
+     "name": "Evaluación de Resiliencia Centroamérica",
+     "country": "Guatemala / Honduras",
+     "beneficiaries": "79,000",
+     "status": "Activo",
+     "progress": 92
+    }
+   ]
+  },
+  "administracion": {
+   "title": "Administración del Sistema",
+   "subtitle": "Configuración de roles, oficinas regionales, seguridad y parámetros generales.",
+   "badge": "Acceso Administrador",
+   "kpis": [
+    {
+     "label": "Usuarios Activos",
+     "value": "412",
+     "change": "30 oficinas regionales"
+    },
+    {
+     "label": "Seguridad 2FA",
+     "value": "99.2%",
+     "change": "Política activa"
+    },
+    {
+     "label": "Integraciones API",
+     "value": "14",
+     "change": "Todas sincronizadas"
+    },
+    {
+     "label": "Disponibilidad Sistema",
+     "value": "99.98%",
+     "change": "Últimos 90 días"
+    }
+   ],
+   "items": [
+    {
+     "name": "Sincronización CRM de Donantes",
+     "country": "Sede Central",
+     "beneficiaries": "Interno",
+     "status": "Activo",
+     "progress": 100
+    },
+    {
+     "name": "Portal de Reportes de Campo Offline",
+     "country": "África Oriental",
+     "beneficiaries": "Interno",
+     "status": "Activo",
+     "progress": 95
+    },
+    {
+     "name": "Gestión de Permisos Regionales",
+     "country": "Latinoamérica",
+     "beneficiaries": "Interno",
+     "status": "Activo",
+     "progress": 100
+    }
+   ]
+  }
+ }
+}
